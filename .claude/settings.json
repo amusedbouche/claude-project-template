@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(mkdir *)",
+      "Bash(chmod *)",
+      "Bash(ls *)",
+      "Read",
+      "Write",
+      "Edit",
+      "Agent"
+    ],
+    "deny": []
+  }
+}
